@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1766327082 source:e:\project os\client\main.cpp
+	<windows.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<string>
+

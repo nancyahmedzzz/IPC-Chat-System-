@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1766327238 source:e:\project os\server\main.cpp
+	<windows.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<thread>
+	<vector>
+	<mutex>
+	<algorithm>
+	<string>
+
